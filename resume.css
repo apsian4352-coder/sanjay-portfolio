@@ -1,24 +1,28 @@
 /* ==========================================================================
    Sanjay Singh — Resume Stylesheet
-   Separate black-and-beige ATS-friendly layout with clean print-to-PDF CSS
+   Separate white-and-beige ATS-friendly layout with clean print-to-PDF CSS
    ========================================================================== */
 
 :root {
-  /* Screen Palette (matches portfolio identity) */
-  --bg-page: #0f0e0c;
-  --bg-sheet: #171613;
-  --bg-toolbar: rgba(15, 14, 12, 0.94);
+  /* Screen Palette (white resume background, dark text, subtle beige accents) */
+  --bg-page: #ffffff;
+  --bg-sheet: #ffffff;
+  --bg-toolbar: rgba(255, 255, 255, 0.96);
 
-  --text-primary: #efe6d5;
-  --text-secondary: #bfb39c;
-  --text-muted: #9a8f7a;
+  --text-primary: #171613;
+  --text-secondary: #3c372f;
+  --text-muted: #6b6154;
 
-  --accent: #d8c5a5;
-  --accent-hover: #e8dac0;
-  --accent-text: #12110e;
+  --accent: #5e503b;
+  --accent-hover: #463b2b;
+  --accent-text: #ffffff;
 
-  --border-subtle: #2e2922;
-  --border-strong: #4a4134;
+  --btn-accent-bg: #d8c5a5;
+  --btn-accent-hover: #e4d4b9;
+  --btn-accent-text: #171613;
+
+  --border-subtle: #e2d8c8;
+  --border-strong: #cbbca3;
 
   /* Print Palette (ink-friendly, preserves warm beige identity) */
   --print-bg: #ffffff;
@@ -149,14 +153,14 @@ a {
 }
 
 .btn-primary {
-  background-color: var(--accent);
-  color: var(--accent-text);
-  border-color: var(--accent);
+  background-color: var(--btn-accent-bg);
+  color: var(--btn-accent-text);
+  border-color: var(--btn-accent-bg);
 }
 
 .btn-primary:hover {
-  background-color: var(--accent-hover);
-  border-color: var(--accent-hover);
+  background-color: var(--btn-accent-hover);
+  border-color: var(--btn-accent-hover);
 }
 
 .btn-secondary {
@@ -167,7 +171,7 @@ a {
 
 .btn-secondary:hover {
   border-color: var(--accent);
-  background-color: #211f1b;
+  background-color: #f6f2ea;
 }
 
 /* Resume Container & Sheet */
@@ -182,7 +186,7 @@ a {
   background-color: var(--bg-sheet);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
-  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 10px 30px rgba(23, 22, 19, 0.08);
 }
 
 /* Resume Header */
